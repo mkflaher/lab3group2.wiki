@@ -14,4 +14,6 @@ UltraSonic sensors typically use travel time, or Time of Flight (ToF), to determ
 Paper describing use of US and IR sensors together for distance measurement: http://waset.org/publications/6833
 
 # Bluetooth RSSI
-Received Signal Strength Indicator (RSSI) uses the strength of the beacon's signal as seen by the receiver (such as a smartphone). This is dependent on the Broadcasting power of the signal (kinda like signal strength). This
+Received Signal Strength Indicator (RSSI) uses the strength of the beacon's signal as seen by the receiver (such as a smartphone). This is dependent on the Broadcasting power of the signal (kinda like signal strength). It is also dependent on how often the signals are sent, or how often they 'blink'. Bluetooth doesn't work constantly and the more often they blink, the more power is used. A happy medium would need to be found to limit battery usage and maximize accuracy. Also, using bluetooth RSSI would require each bot (in this case I'll assume 3) to have 3 blueSMiRF modules, as they have to be connected to each other. This is assuming, however, that the modules will only handle 1 connection at a time.
+
+https://iotandelectronics.wordpress.com/2016/10/07/how-to-calculate-distance-from-the-rssi-value-of-the-ble-beacon/
