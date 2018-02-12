@@ -5,3 +5,6 @@ To maintain direction, use magnetometer - current SPI candidate: https://www.pol
 Possibility for detecting robot direction (not distance) - https://www.pololu.com/product/701/resources
 
 Trilateration - https://en.wikipedia.org/wiki/Trilateration (Different from triangulation)
+
+Let there be three distinct points (0,0), (h,0) and (0,k)
+Let r<sub>1</sub>, r<sub>2</sub>, r<sub>3</sub> 
