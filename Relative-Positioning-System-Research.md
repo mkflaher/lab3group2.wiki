@@ -6,5 +6,4 @@ Possibility for detecting robot direction (not distance) - https://www.pololu.co
 
 Trilateration - https://en.wikipedia.org/wiki/Trilateration (Different from triangulation)
 
-Let there be three distinct points (0,0), (h,0) and (0,k)
-Let r<sub>1</sub>, r<sub>2</sub>, r<sub>3</sub> 
+![Diagram of trilateration process.](https://github.com/seanflahertyttu/lab3group2/blob/master/trilat.png?raw=true)
