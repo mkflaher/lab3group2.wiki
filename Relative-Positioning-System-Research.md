@@ -6,4 +6,8 @@ Possibility for detecting robot direction (not distance) - https://www.pololu.co
 
 Trilateration - https://en.wikipedia.org/wiki/Trilateration (Different from triangulation)
 
+# Algorithm
+
+![Algorithm for trilateration](https://github.com/seanflahertyttu/lab3group2/blob/master/trilat_algorithm.png?raw=true)
+
 ![Diagram of trilateration process.](https://github.com/seanflahertyttu/lab3group2/blob/master/trilat.png?raw=true)
