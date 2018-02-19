@@ -17,6 +17,10 @@
 
 ### Translation
 
-'F' -> forward one full rotation of treads (moves until full rotation detected, then records the time it took)
+'F' -> forward one full rotation of treads (moves until half rotation detected, records time and moves twice that)
 
 'f' -> Forward 1/10 full rotation (time for full rotation must be counted)
+
+### Other
+
+'X' -> Emergency Stop
