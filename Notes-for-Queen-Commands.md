@@ -21,6 +21,6 @@
 
 'f' -> Forward 1/10 full rotation (time for full rotation must be counted)
 
-### Other
+## Other
 
 'X' -> Emergency Stop
