@@ -15,4 +15,8 @@
 
 'L' -> rotate 90 degrees left
 
-'F' -> forward one full rotation of treads
+### Translation
+
+'F' -> forward one full rotation of treads (moves until full rotation detected, then records the time it took)
+
+'f' -> Forward 1/10 full rotation (time for full rotation must be counted)
