@@ -1,4 +1,4 @@
-[MSP432 Driverlib User's Guide](http://localhost:55432/content/c:/ti/simplelink_msp432p4_sdk_1_60_00_12/docs/driverlib/msp432p4xx/MSP432_DriverLib_Users_Guide-MSP432P4xx-4_10_02_00.pdf)
+[MSP432 Driverlib User's Guide](https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/166/MSP432_5F00_DriverLib_5F00_Users_5F00_Guide_2D00_MSP432P4xx_2D00_2_5F00_20_5F00_00_5F00_08.pdf)
 
 [Migrating to MSP432](http://www.ti.com/lit/an/slaa656d/slaa656d.pdf)
 
