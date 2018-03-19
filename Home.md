@@ -9,10 +9,10 @@ Each project team must keep a project notebook. This notebook must be up-loaded 
 * The third division must contain all of the experimental data.
 * The fourth division must contain the following:
 
-    A.  complete circuit diagram, parts list and any schematic and/or circuit board layout files.
-    B.  complete flowchart, software listing and software files.
-    C.  timetable (Gantt Chart, original and actual, only)
-    D.  budget (Est. expense including labor & equip, original and actual, only)
+   1.  complete circuit diagram, parts list and any schematic and/or circuit board layout files.
+   1.  complete flowchart, software listing and software files.
+   1.  timetable (Gantt Chart, original and actual, only)
+   1.  budget (Est. expense including labor & equip, original and actual, only)
 
 
 This Wiki (not the repository) is for sharing links and notes and stuff. 
