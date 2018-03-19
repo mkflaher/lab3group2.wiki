@@ -3,3 +3,5 @@
 [Migrating to MSP432](http://www.ti.com/lit/an/slaa656d/slaa656d.pdf)
 
 [CCS for MSP432](http://www.ti.com/lit/ug/slau575j/slau575j.pdf)
+
+[MSP432 Technical Info](http://www.ti.com/lit/ug/slau356h/slau356h.pdf)
