@@ -13,6 +13,3 @@ Each project team must keep a project notebook. This notebook must be up-loaded 
    1.  complete flowchart, software listing and software files.
    1.  timetable (Gantt Chart, original and actual, only)
    1.  budget (Est. expense including labor & equip, original and actual, only)
-
-
-This Wiki (not the repository) is for sharing links and notes and stuff. 
